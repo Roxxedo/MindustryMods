@@ -8,7 +8,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 88583367,
-                "download_count": 7776,
+                "download_count": 8337,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.8/Mindustry.jar",
                 "created_at": "2026-11-18T20:26:07Z",
                 "updated_at": "2026-11-18T20:26:09Z"
@@ -16,7 +16,7 @@
             {
                 "name": "server-release.jar",
                 "size": 19353710,
-                "download_count": 7085,
+                "download_count": 7238,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.8/server-release.jar",
                 "created_at": "2026-11-18T20:26:10Z",
                 "updated_at": "2026-11-18T20:26:11Z"
@@ -24,7 +24,7 @@
             {
                 "name": "dependencies.jar",
                 "size": 15344152,
-                "download_count": 856,
+                "download_count": 908,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.8/dependencies.jar",
                 "created_at": "2026-11-18T20:26:12Z",
                 "updated_at": "2026-11-18T20:26:13Z"
@@ -32,7 +32,7 @@
             {
                 "name": "assets.jar",
                 "size": 35388104,
-                "download_count": 2310,
+                "download_count": 2403,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.8/assets.jar",
                 "created_at": "2026-11-18T20:26:14Z",
                 "updated_at": "2026-11-18T20:26:16Z"
@@ -50,7 +50,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 88677884,
-                "download_count": 22116,
+                "download_count": 22178,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.7/Mindustry.jar",
                 "created_at": "2026-10-08T00:22:59Z",
                 "updated_at": "2026-10-08T00:23:02Z"
@@ -58,7 +58,7 @@
             {
                 "name": "server-release.jar",
                 "size": 19453000,
-                "download_count": 8460,
+                "download_count": 8522,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.7/server-release.jar",
                 "created_at": "2026-10-08T00:23:03Z",
                 "updated_at": "2026-10-08T00:23:05Z"
@@ -66,7 +66,7 @@
             {
                 "name": "dependencies.jar",
                 "size": 15442202,
-                "download_count": 5616,
+                "download_count": 5633,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.7/dependencies.jar",
                 "created_at": "2026-10-08T00:23:06Z",
                 "updated_at": "2026-10-08T00:23:07Z"
@@ -74,7 +74,7 @@
             {
                 "name": "assets.jar",
                 "size": 35390558,
-                "download_count": 2519,
+                "download_count": 2526,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.7/assets.jar",
                 "created_at": "2026-10-08T00:23:08Z",
                 "updated_at": "2026-10-08T00:23:10Z"
@@ -92,7 +92,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 88681189,
-                "download_count": 780,
+                "download_count": 798,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.6/Mindustry.jar",
                 "created_at": "2026-10-06T21:10:49Z",
                 "updated_at": "2026-10-06T21:10:52Z"
@@ -100,7 +100,7 @@
             {
                 "name": "server-release.jar",
                 "size": 19462636,
-                "download_count": 503,
+                "download_count": 506,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.6/server-release.jar",
                 "created_at": "2026-10-06T21:10:53Z",
                 "updated_at": "2026-10-06T21:10:54Z"
@@ -134,7 +134,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 88902250,
-                "download_count": 10015,
+                "download_count": 10045,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.5/Mindustry.jar",
                 "created_at": "2026-09-20T13:59:02Z",
                 "updated_at": "2026-09-20T13:59:06Z"
@@ -142,7 +142,7 @@
             {
                 "name": "server-release.jar",
                 "size": 19424950,
-                "download_count": 3477,
+                "download_count": 3495,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.5/server-release.jar",
                 "created_at": "2026-09-20T13:59:07Z",
                 "updated_at": "2026-09-20T13:59:08Z"
@@ -150,7 +150,7 @@
             {
                 "name": "dependencies.jar",
                 "size": 15413383,
-                "download_count": 2225,
+                "download_count": 2247,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.5/dependencies.jar",
                 "created_at": "2026-09-20T13:59:09Z",
                 "updated_at": "2026-09-20T13:59:10Z"
@@ -158,7 +158,7 @@
             {
                 "name": "assets.jar",
                 "size": 35610136,
-                "download_count": 1202,
+                "download_count": 1203,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.5/assets.jar",
                 "created_at": "2026-09-20T13:59:12Z",
                 "updated_at": "2026-09-20T13:59:13Z"
@@ -176,7 +176,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 87044493,
-                "download_count": 3557,
+                "download_count": 3577,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.4/Mindustry.jar",
                 "created_at": "2026-09-14T02:47:12Z",
                 "updated_at": "2026-09-14T02:47:15Z"
@@ -184,7 +184,7 @@
             {
                 "name": "server-release.jar",
                 "size": 19421337,
-                "download_count": 826,
+                "download_count": 828,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.4/server-release.jar",
                 "created_at": "2026-09-14T02:47:15Z",
                 "updated_at": "2026-09-14T02:47:16Z"
@@ -218,7 +218,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 87031418,
-                "download_count": 1184,
+                "download_count": 1186,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.3/Mindustry.jar",
                 "created_at": "2026-09-13T03:57:56Z",
                 "updated_at": "2026-09-13T03:58:00Z"
@@ -226,7 +226,7 @@
             {
                 "name": "server-release.jar",
                 "size": 19420865,
-                "download_count": 213,
+                "download_count": 215,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.3/server-release.jar",
                 "created_at": "2026-09-13T03:58:01Z",
                 "updated_at": "2026-09-13T03:58:02Z"
@@ -260,7 +260,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 87022576,
-                "download_count": 666,
+                "download_count": 670,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.2/Mindustry.jar",
                 "created_at": "2026-09-12T17:37:46Z",
                 "updated_at": "2026-09-12T17:37:48Z"
@@ -268,7 +268,7 @@
             {
                 "name": "server-release.jar",
                 "size": 19420512,
-                "download_count": 226,
+                "download_count": 227,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.2/server-release.jar",
                 "created_at": "2026-09-12T17:37:49Z",
                 "updated_at": "2026-09-12T17:37:50Z"
@@ -302,7 +302,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 87033822,
-                "download_count": 1872,
+                "download_count": 1882,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.1/Mindustry.jar",
                 "created_at": "2026-09-11T06:47:50Z",
                 "updated_at": "2026-09-11T06:47:54Z"
@@ -310,7 +310,7 @@
             {
                 "name": "server-release.jar",
                 "size": 19419876,
-                "download_count": 339,
+                "download_count": 341,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.1/server-release.jar",
                 "created_at": "2026-09-11T06:47:55Z",
                 "updated_at": "2026-09-11T06:47:56Z"
@@ -326,7 +326,7 @@
             {
                 "name": "assets.jar",
                 "size": 35603070,
-                "download_count": 205,
+                "download_count": 206,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160.1/assets.jar",
                 "created_at": "2026-09-11T06:48:00Z",
                 "updated_at": "2026-09-11T06:48:02Z"
@@ -344,7 +344,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 87039071,
-                "download_count": 878,
+                "download_count": 903,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160/Mindustry.jar",
                 "created_at": "2026-09-11T01:21:58Z",
                 "updated_at": "2026-09-11T01:22:01Z"
@@ -352,7 +352,7 @@
             {
                 "name": "server-release.jar",
                 "size": 19419288,
-                "download_count": 600,
+                "download_count": 605,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160/server-release.jar",
                 "created_at": "2026-09-11T01:22:02Z",
                 "updated_at": "2026-09-11T01:22:03Z"
@@ -360,7 +360,7 @@
             {
                 "name": "dependencies.jar",
                 "size": 15402174,
-                "download_count": 7145,
+                "download_count": 7278,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160/dependencies.jar",
                 "created_at": "2026-09-11T01:22:04Z",
                 "updated_at": "2026-09-11T01:22:05Z"
@@ -368,7 +368,7 @@
             {
                 "name": "assets.jar",
                 "size": 35605427,
-                "download_count": 85,
+                "download_count": 86,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v160/assets.jar",
                 "created_at": "2026-09-11T01:22:06Z",
                 "updated_at": "2026-09-11T01:22:07Z"
@@ -386,7 +386,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 86634761,
-                "download_count": 22739,
+                "download_count": 22771,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v159.7/Mindustry.jar",
                 "created_at": "2026-07-19T21:44:30Z",
                 "updated_at": "2026-07-19T21:44:34Z"
@@ -394,7 +394,7 @@
             {
                 "name": "server-release.jar",
                 "size": 19158443,
-                "download_count": 5469,
+                "download_count": 5470,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v159.7/server-release.jar",
                 "created_at": "2026-07-19T21:44:35Z",
                 "updated_at": "2026-07-19T21:44:36Z"
@@ -402,7 +402,7 @@
             {
                 "name": "dependencies.jar",
                 "size": 15255490,
-                "download_count": 9349,
+                "download_count": 9404,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v159.7/dependencies.jar",
                 "created_at": "2026-07-19T21:44:37Z",
                 "updated_at": "2026-07-19T21:44:38Z"
@@ -410,7 +410,7 @@
             {
                 "name": "assets.jar",
                 "size": 35281991,
-                "download_count": 3283,
+                "download_count": 3286,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v159.7/assets.jar",
                 "created_at": "2026-07-19T21:44:39Z",
                 "updated_at": "2026-07-19T21:44:41Z"
@@ -428,7 +428,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 86624922,
-                "download_count": 2876,
+                "download_count": 2879,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v159.6/Mindustry.jar",
                 "created_at": "2026-07-15T02:42:05Z",
                 "updated_at": "2026-07-15T02:42:07Z"
@@ -436,7 +436,7 @@
             {
                 "name": "server-release.jar",
                 "size": 19155189,
-                "download_count": 677,
+                "download_count": 683,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v159.6/server-release.jar",
                 "created_at": "2026-07-15T02:42:08Z",
                 "updated_at": "2026-07-15T02:42:08Z"
@@ -470,7 +470,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 86629111,
-                "download_count": 1203,
+                "download_count": 1212,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v159.5/Mindustry.jar",
                 "created_at": "2026-07-13T17:37:20Z",
                 "updated_at": "2026-07-13T17:37:23Z"
@@ -478,7 +478,7 @@
             {
                 "name": "server-release.jar",
                 "size": 19155247,
-                "download_count": 231,
+                "download_count": 232,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v159.5/server-release.jar",
                 "created_at": "2026-07-13T17:37:24Z",
                 "updated_at": "2026-07-13T17:37:24Z"
@@ -486,7 +486,7 @@
             {
                 "name": "dependencies.jar",
                 "size": 15250505,
-                "download_count": 779,
+                "download_count": 780,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v159.5/dependencies.jar",
                 "created_at": "2026-07-13T17:37:25Z",
                 "updated_at": "2026-07-13T17:37:26Z"
@@ -512,7 +512,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 86230982,
-                "download_count": 1856,
+                "download_count": 1871,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v159.3/Mindustry.jar",
                 "created_at": "2026-07-11T13:20:49Z",
                 "updated_at": "2026-07-11T13:20:52Z"
@@ -520,7 +520,7 @@
             {
                 "name": "server-release.jar",
                 "size": 18749981,
-                "download_count": 428,
+                "download_count": 430,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v159.3/server-release.jar",
                 "created_at": "2026-07-11T13:20:53Z",
                 "updated_at": "2026-07-11T13:20:55Z"
@@ -554,7 +554,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 85177108,
-                "download_count": 1956,
+                "download_count": 1971,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v159.2/Mindustry.jar",
                 "created_at": "2026-07-08T13:49:35Z",
                 "updated_at": "2026-07-08T13:49:43Z"
@@ -562,7 +562,7 @@
             {
                 "name": "server-release.jar",
                 "size": 18721499,
-                "download_count": 451,
+                "download_count": 452,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v159.2/server-release.jar",
                 "created_at": "2026-07-08T13:49:44Z",
                 "updated_at": "2026-07-08T13:49:45Z"
@@ -596,7 +596,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 85168963,
-                "download_count": 962,
+                "download_count": 967,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v159.1/Mindustry.jar",
                 "created_at": "2026-07-07T13:45:35Z",
                 "updated_at": "2026-07-07T13:45:37Z"
@@ -604,7 +604,7 @@
             {
                 "name": "server-release.jar",
                 "size": 18719530,
-                "download_count": 247,
+                "download_count": 248,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v159.1/server-release.jar",
                 "created_at": "2026-07-07T13:45:38Z",
                 "updated_at": "2026-07-07T13:45:40Z"
@@ -638,7 +638,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 85175278,
-                "download_count": 1492,
+                "download_count": 1509,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v159/Mindustry.jar",
                 "created_at": "2026-07-06T23:41:47Z",
                 "updated_at": "2026-07-06T23:41:50Z"
@@ -646,7 +646,7 @@
             {
                 "name": "server-release.jar",
                 "size": 18719124,
-                "download_count": 436,
+                "download_count": 438,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v159/server-release.jar",
                 "created_at": "2026-07-06T23:41:51Z",
                 "updated_at": "2026-07-06T23:41:53Z"
@@ -654,7 +654,7 @@
             {
                 "name": "dependencies.jar",
                 "size": 13505117,
-                "download_count": 1997,
+                "download_count": 2010,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v159/dependencies.jar",
                 "created_at": "2026-07-06T23:41:54Z",
                 "updated_at": "2026-07-06T23:41:55Z"
@@ -680,7 +680,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 84728358,
-                "download_count": 20196,
+                "download_count": 20211,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v158.1/Mindustry.jar",
                 "created_at": "2026-05-25T00:16:01Z",
                 "updated_at": "2026-05-25T00:16:04Z"
@@ -688,7 +688,7 @@
             {
                 "name": "server-release.jar",
                 "size": 16721255,
-                "download_count": 4635,
+                "download_count": 4636,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v158.1/server-release.jar",
                 "created_at": "2026-05-25T00:16:04Z",
                 "updated_at": "2026-05-25T00:16:05Z"
@@ -696,7 +696,7 @@
             {
                 "name": "dependencies.jar",
                 "size": 11671914,
-                "download_count": 4696,
+                "download_count": 4697,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v158.1/dependencies.jar",
                 "created_at": "2026-05-25T00:16:06Z",
                 "updated_at": "2026-05-25T00:16:07Z"
@@ -722,7 +722,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 84728229,
-                "download_count": 2347,
+                "download_count": 2367,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v158/Mindustry.jar",
                 "created_at": "2026-05-23T22:37:46Z",
                 "updated_at": "2026-05-23T22:37:50Z"
@@ -730,7 +730,7 @@
             {
                 "name": "server-release.jar",
                 "size": 16719960,
-                "download_count": 488,
+                "download_count": 491,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v158/server-release.jar",
                 "created_at": "2026-05-23T22:37:51Z",
                 "updated_at": "2026-05-23T22:37:52Z"
@@ -738,7 +738,7 @@
             {
                 "name": "dependencies.jar",
                 "size": 11670502,
-                "download_count": 758,
+                "download_count": 759,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v158/dependencies.jar",
                 "created_at": "2026-05-23T22:37:53Z",
                 "updated_at": "2026-05-23T22:37:54Z"
@@ -764,7 +764,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 84587299,
-                "download_count": 15372,
+                "download_count": 15387,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v157.4/Mindustry.jar",
                 "created_at": "2026-04-22T01:27:33Z",
                 "updated_at": "2026-04-22T01:27:37Z"
@@ -772,7 +772,7 @@
             {
                 "name": "server-release.jar",
                 "size": 16649913,
-                "download_count": 3344,
+                "download_count": 3345,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v157.4/server-release.jar",
                 "created_at": "2026-04-22T01:27:39Z",
                 "updated_at": "2026-04-22T01:27:40Z"
@@ -806,7 +806,7 @@
             {
                 "name": "server-release.jar",
                 "size": 16639589,
-                "download_count": 574,
+                "download_count": 575,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v157.3/server-release.jar",
                 "created_at": "2026-04-18T01:06:04Z",
                 "updated_at": "2026-04-18T01:06:05Z"
@@ -840,7 +840,7 @@
             {
                 "name": "server-release.jar",
                 "size": 16627569,
-                "download_count": 378,
+                "download_count": 379,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v157.2/server-release.jar",
                 "created_at": "2026-04-15T17:29:14Z",
                 "updated_at": "2026-04-15T17:29:15Z"
@@ -874,7 +874,7 @@
             {
                 "name": "server-release.jar",
                 "size": 16628686,
-                "download_count": 213,
+                "download_count": 214,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v157.1/server-release.jar",
                 "created_at": "2026-04-14T21:13:50Z",
                 "updated_at": "2026-04-14T21:13:51Z"
@@ -900,7 +900,7 @@
             {
                 "name": "dependencies.jar",
                 "size": 11622768,
-                "download_count": 5300,
+                "download_count": 5304,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v157/dependencies.jar",
                 "created_at": "2026-04-09T02:00:49Z",
                 "updated_at": "2026-04-09T02:01:11Z"
@@ -908,7 +908,7 @@
             {
                 "name": "server-release.jar",
                 "size": 16627234,
-                "download_count": 755,
+                "download_count": 756,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v157/server-release.jar",
                 "created_at": "2026-04-09T02:00:57Z",
                 "updated_at": "2026-04-09T02:01:26Z"
@@ -916,7 +916,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 84540141,
-                "download_count": 3478,
+                "download_count": 3479,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v157/Mindustry.jar",
                 "created_at": "2026-04-09T02:01:54Z",
                 "updated_at": "2026-04-09T02:02:46Z"
@@ -942,7 +942,7 @@
             {
                 "name": "server-release.jar",
                 "size": 16244772,
-                "download_count": 766,
+                "download_count": 767,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v156.2/server-release.jar",
                 "created_at": "2026-03-27T17:13:04Z",
                 "updated_at": "2026-03-27T17:13:04Z"
@@ -976,7 +976,7 @@
             {
                 "name": "server-release.jar",
                 "size": 16243910,
-                "download_count": 198,
+                "download_count": 199,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v156.1/server-release.jar",
                 "created_at": "2026-03-25T15:49:21Z",
                 "updated_at": "2026-03-25T15:49:22Z"
@@ -1002,7 +1002,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 83878114,
-                "download_count": 778,
+                "download_count": 779,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v156/Mindustry.jar",
                 "created_at": "2026-03-23T19:47:22Z",
                 "updated_at": "2026-03-23T19:47:25Z"
@@ -1010,7 +1010,7 @@
             {
                 "name": "server-release.jar",
                 "size": 15980949,
-                "download_count": 458,
+                "download_count": 459,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v156/server-release.jar",
                 "created_at": "2026-03-23T19:47:26Z",
                 "updated_at": "2026-03-23T19:47:26Z"
@@ -1036,7 +1036,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 80412995,
-                "download_count": 6686,
+                "download_count": 6688,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v155.4/Mindustry.jar",
                 "created_at": "2026-02-16T18:18:03Z",
                 "updated_at": "2026-02-16T18:18:05Z"
@@ -1044,7 +1044,7 @@
             {
                 "name": "server-release.jar",
                 "size": 14447182,
-                "download_count": 2148,
+                "download_count": 2149,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v155.4/server-release.jar",
                 "created_at": "2026-02-16T18:18:06Z",
                 "updated_at": "2026-02-16T18:18:07Z"
@@ -1078,7 +1078,7 @@
             {
                 "name": "server-release.jar",
                 "size": 14444556,
-                "download_count": 265,
+                "download_count": 266,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v155.3/server-release.jar",
                 "created_at": "2026-02-13T16:42:55Z",
                 "updated_at": "2026-02-13T16:42:56Z"
@@ -1104,7 +1104,7 @@
             {
                 "name": "server-release.jar",
                 "size": 14444270,
-                "download_count": 168,
+                "download_count": 169,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v155.2/server-release.jar",
                 "created_at": "2026-02-12T01:56:29Z",
                 "updated_at": "2026-02-12T01:56:36Z"
@@ -1130,7 +1130,7 @@
             {
                 "name": "server-release.jar",
                 "size": 14439197,
-                "download_count": 172,
+                "download_count": 173,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v155.1/server-release.jar",
                 "created_at": "2026-02-10T16:09:38Z",
                 "updated_at": "2026-02-10T16:09:38Z"
@@ -1148,7 +1148,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 89232650,
-                "download_count": 1640,
+                "download_count": 1641,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v155/Mindustry.jar",
                 "created_at": "2026-02-09T03:44:56Z",
                 "updated_at": "2026-02-09T03:44:59Z"
@@ -1156,7 +1156,7 @@
             {
                 "name": "server-release.jar",
                 "size": 14436526,
-                "download_count": 340,
+                "download_count": 341,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v155/server-release.jar",
                 "created_at": "2026-02-09T03:45:01Z",
                 "updated_at": "2026-02-09T03:45:02Z"
@@ -1174,7 +1174,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 79795238,
-                "download_count": 13527,
+                "download_count": 13528,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v154.3/Mindustry.jar",
                 "created_at": "2025-12-21T15:15:58Z",
                 "updated_at": "2025-12-21T15:16:01Z"
@@ -1182,7 +1182,7 @@
             {
                 "name": "server-release.jar",
                 "size": 13944966,
-                "download_count": 2226,
+                "download_count": 2249,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v154.3/server-release.jar",
                 "created_at": "2025-12-21T15:16:02Z",
                 "updated_at": "2025-12-21T15:16:03Z"
@@ -1208,7 +1208,7 @@
             {
                 "name": "server-release.jar",
                 "size": 13943433,
-                "download_count": 385,
+                "download_count": 386,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v154.2/server-release.jar",
                 "created_at": "2025-12-18T00:14:45Z",
                 "updated_at": "2025-12-18T00:14:46Z"
@@ -1226,7 +1226,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 79789816,
-                "download_count": 2693,
+                "download_count": 2695,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v154/Mindustry.jar",
                 "created_at": "2025-12-16T23:05:40Z",
                 "updated_at": "2025-12-16T23:05:42Z"
@@ -1234,7 +1234,7 @@
             {
                 "name": "server-release.jar",
                 "size": 13943370,
-                "download_count": 551,
+                "download_count": 552,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v154/server-release.jar",
                 "created_at": "2025-12-16T23:05:43Z",
                 "updated_at": "2025-12-16T23:05:44Z"
@@ -1252,7 +1252,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 75807478,
-                "download_count": 10595,
+                "download_count": 10596,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v153/Mindustry.jar",
                 "created_at": "2025-10-30T17:52:28Z",
                 "updated_at": "2025-10-30T17:52:30Z"
@@ -1260,7 +1260,7 @@
             {
                 "name": "server-release.jar",
                 "size": 13660188,
-                "download_count": 1913,
+                "download_count": 1914,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v153/server-release.jar",
                 "created_at": "2025-10-30T17:52:30Z",
                 "updated_at": "2025-10-30T17:52:31Z"
@@ -1286,7 +1286,7 @@
             {
                 "name": "server-release.jar",
                 "size": 13311400,
-                "download_count": 1374,
+                "download_count": 1375,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v152.2/server-release.jar",
                 "created_at": "2025-09-29T12:59:19Z",
                 "updated_at": "2025-09-29T12:59:20Z"
@@ -1312,7 +1312,7 @@
             {
                 "name": "server-release.jar",
                 "size": 13296570,
-                "download_count": 132,
+                "download_count": 133,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v152.1/server-release.jar",
                 "created_at": "2025-09-28T14:59:14Z",
                 "updated_at": "2025-09-28T14:59:15Z"
@@ -1330,7 +1330,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 75271068,
-                "download_count": 2141,
+                "download_count": 2142,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v152/Mindustry.jar",
                 "created_at": "2025-09-27T04:51:52Z",
                 "updated_at": "2025-09-27T04:51:55Z"
@@ -1338,7 +1338,7 @@
             {
                 "name": "server-release.jar",
                 "size": 13296118,
-                "download_count": 410,
+                "download_count": 411,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v152/server-release.jar",
                 "created_at": "2025-09-27T04:51:56Z",
                 "updated_at": "2025-09-27T04:51:57Z"
@@ -1364,7 +1364,7 @@
             {
                 "name": "server-release.jar",
                 "size": 11376406,
-                "download_count": 1103,
+                "download_count": 1104,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v151.1/server-release.jar",
                 "created_at": "2025-08-25T19:02:14Z",
                 "updated_at": "2025-08-25T19:02:15Z"
@@ -1382,7 +1382,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 73325399,
-                "download_count": 1613,
+                "download_count": 1614,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v151/Mindustry.jar",
                 "created_at": "2025-08-25T00:07:27Z",
                 "updated_at": "2025-08-25T00:07:30Z"
@@ -1390,7 +1390,7 @@
             {
                 "name": "server-release.jar",
                 "size": 11373665,
-                "download_count": 344,
+                "download_count": 345,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v151/server-release.jar",
                 "created_at": "2025-08-25T00:07:31Z",
                 "updated_at": "2025-08-25T00:07:31Z"
@@ -1416,7 +1416,7 @@
             {
                 "name": "server-release.jar",
                 "size": 11354962,
-                "download_count": 1423,
+                "download_count": 1424,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v150.1/server-release.jar",
                 "created_at": "2025-07-25T23:23:21Z",
                 "updated_at": "2025-07-25T23:23:21Z"
@@ -1434,7 +1434,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 73073317,
-                "download_count": 2853,
+                "download_count": 2856,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v150/Mindustry.jar",
                 "created_at": "2025-07-23T19:22:14Z",
                 "updated_at": "2025-07-23T19:22:16Z"
@@ -1442,7 +1442,7 @@
             {
                 "name": "server-release.jar",
                 "size": 11352365,
-                "download_count": 734,
+                "download_count": 735,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v150/server-release.jar",
                 "created_at": "2025-07-23T19:22:16Z",
                 "updated_at": "2025-07-23T19:22:17Z"
@@ -1460,7 +1460,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 73836093,
-                "download_count": 14243,
+                "download_count": 14247,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v149/Mindustry.jar",
                 "created_at": "2025-04-30T23:34:11Z",
                 "updated_at": "2025-04-30T23:34:14Z"
@@ -1468,7 +1468,7 @@
             {
                 "name": "server-release.jar",
                 "size": 10936805,
-                "download_count": 2946,
+                "download_count": 2947,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v149/server-release.jar",
                 "created_at": "2025-04-30T23:34:15Z",
                 "updated_at": "2025-04-30T23:34:15Z"
@@ -1486,7 +1486,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 73811172,
-                "download_count": 3499,
+                "download_count": 3501,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v148/Mindustry.jar",
                 "created_at": "2025-04-21T14:12:36Z",
                 "updated_at": "2025-04-21T14:12:39Z"
@@ -1494,7 +1494,7 @@
             {
                 "name": "server-release.jar",
                 "size": 10932082,
-                "download_count": 685,
+                "download_count": 686,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v148/server-release.jar",
                 "created_at": "2025-04-21T14:12:39Z",
                 "updated_at": "2025-04-21T14:12:40Z"
@@ -1520,7 +1520,7 @@
             {
                 "name": "server-release.jar",
                 "size": 10917047,
-                "download_count": 535,
+                "download_count": 536,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v147.1/server-release.jar",
                 "created_at": "2025-04-14T03:04:39Z",
                 "updated_at": "2025-04-14T03:04:39Z"
@@ -1538,7 +1538,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 73870562,
-                "download_count": 4442,
+                "download_count": 4444,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v147/Mindustry.jar",
                 "created_at": "2025-04-11T01:24:09Z",
                 "updated_at": "2025-04-11T01:24:13Z"
@@ -1546,7 +1546,7 @@
             {
                 "name": "server-release.jar",
                 "size": 10912753,
-                "download_count": 633,
+                "download_count": 634,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v147/server-release.jar",
                 "created_at": "2025-04-11T01:24:14Z",
                 "updated_at": "2025-04-11T01:24:15Z"
@@ -1564,7 +1564,7 @@
             {
                 "name": "Mindustry.jar",
                 "size": 72939318,
-                "download_count": 120158,
+                "download_count": 120185,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v146/Mindustry.jar",
                 "created_at": "2023-09-04T03:55:56Z",
                 "updated_at": "2023-09-04T03:56:08Z"
@@ -1572,7 +1572,7 @@
             {
                 "name": "server-release.jar",
                 "size": 9633782,
-                "download_count": 31944,
+                "download_count": 31986,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v146/server-release.jar",
                 "created_at": "2024-07-18T17:23:29Z",
                 "updated_at": "2024-07-18T17:23:32Z"
@@ -1598,7 +1598,7 @@
             {
                 "name": "server-release.jar",
                 "size": 9642874,
-                "download_count": 8935,
+                "download_count": 8936,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v145.1/server-release.jar",
                 "created_at": "2023-06-19T21:38:53Z",
                 "updated_at": "2023-06-19T21:38:54Z"
@@ -1624,7 +1624,7 @@
             {
                 "name": "server-release.jar",
                 "size": 9642437,
-                "download_count": 1030,
+                "download_count": 1031,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v145/server-release.jar",
                 "created_at": "2023-06-17T22:03:24Z",
                 "updated_at": "2023-06-17T22:03:25Z"
@@ -1650,7 +1650,7 @@
             {
                 "name": "server-release.jar",
                 "size": 9622289,
-                "download_count": 2302,
+                "download_count": 2303,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v144.3/server-release.jar",
                 "created_at": "2023-05-23T02:07:28Z",
                 "updated_at": "2023-05-23T02:07:29Z"
@@ -1676,7 +1676,7 @@
             {
                 "name": "server-release.jar",
                 "size": 9622488,
-                "download_count": 272,
+                "download_count": 273,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v144.2/server-release.jar",
                 "created_at": "2023-05-22T02:36:04Z",
                 "updated_at": "2023-05-22T02:36:05Z"
@@ -1702,7 +1702,7 @@
             {
                 "name": "server-release.jar",
                 "size": 9542237,
-                "download_count": 779,
+                "download_count": 780,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v144.1/server-release.jar",
                 "created_at": "2023-05-13T15:18:29Z",
                 "updated_at": "2023-05-13T15:18:33Z"
@@ -1728,7 +1728,7 @@
             {
                 "name": "server-release.jar",
                 "size": 9601574,
-                "download_count": 301,
+                "download_count": 302,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v144/server-release.jar",
                 "created_at": "2023-05-11T19:42:59Z",
                 "updated_at": "2023-05-11T19:42:59Z"
@@ -1754,7 +1754,7 @@
             {
                 "name": "server-release.jar",
                 "size": 9582318,
-                "download_count": 2522,
+                "download_count": 2523,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v143.1/server-release.jar",
                 "created_at": "2023-04-08T15:08:02Z",
                 "updated_at": "2023-04-08T15:08:03Z"
@@ -1772,7 +1772,7 @@
             {
                 "name": "server-release.jar",
                 "size": 9570182,
-                "download_count": 939,
+                "download_count": 940,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v143/server-release.jar",
                 "created_at": "2023-04-01T03:34:55Z",
                 "updated_at": "2023-04-01T03:34:56Z"
@@ -1806,7 +1806,7 @@
             {
                 "name": "server-release.jar",
                 "size": 9475832,
-                "download_count": 2858,
+                "download_count": 2859,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v142/server-release.jar",
                 "created_at": "2023-02-22T18:05:22Z",
                 "updated_at": "2023-02-22T18:05:25Z"
@@ -1832,7 +1832,7 @@
             {
                 "name": "server-release.jar",
                 "size": 9533131,
-                "download_count": 2080,
+                "download_count": 2081,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v141.3/server-release.jar",
                 "created_at": "2023-01-22T18:32:49Z",
                 "updated_at": "2023-01-22T18:32:51Z"
@@ -1858,7 +1858,7 @@
             {
                 "name": "server-release.jar",
                 "size": 9531541,
-                "download_count": 785,
+                "download_count": 786,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v141.2/server-release.jar",
                 "created_at": "2023-01-13T15:19:42Z",
                 "updated_at": "2023-01-13T15:19:43Z"
@@ -1884,7 +1884,7 @@
             {
                 "name": "server-release.jar",
                 "size": 9535114,
-                "download_count": 205,
+                "download_count": 206,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v141.1/server-release.jar",
                 "created_at": "2023-01-12T19:56:41Z",
                 "updated_at": "2023-01-12T19:56:42Z"
@@ -1910,7 +1910,7 @@
             {
                 "name": "server-release.jar",
                 "size": 9536222,
-                "download_count": 265,
+                "download_count": 266,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v141/server-release.jar",
                 "created_at": "2023-01-12T16:46:45Z",
                 "updated_at": "2023-01-12T16:46:47Z"
@@ -1936,7 +1936,7 @@
             {
                 "name": "server-release.jar",
                 "size": 9452152,
-                "download_count": 3540,
+                "download_count": 3541,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v140.4/server-release.jar",
                 "created_at": "2022-11-13T15:32:06Z",
                 "updated_at": "2022-11-13T15:32:11Z"
@@ -1962,7 +1962,7 @@
             {
                 "name": "server-release.jar",
                 "size": 9451084,
-                "download_count": 523,
+                "download_count": 524,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v140.3/server-release.jar",
                 "created_at": "2022-11-11T11:36:47Z",
                 "updated_at": "2022-11-11T11:36:49Z"
@@ -1988,7 +1988,7 @@
             {
                 "name": "server-release.jar",
                 "size": 9564918,
-                "download_count": 200,
+                "download_count": 201,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v140.2/server-release.jar",
                 "created_at": "2022-11-09T03:10:14Z",
                 "updated_at": "2022-11-09T03:10:15Z"
@@ -2014,7 +2014,7 @@
             {
                 "name": "server-release.jar",
                 "size": 9549413,
-                "download_count": 322,
+                "download_count": 323,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v140.1/server-release.jar",
                 "created_at": "2022-11-03T15:50:14Z",
                 "updated_at": "2022-11-03T15:50:15Z"
@@ -2040,7 +2040,7 @@
             {
                 "name": "server-release.jar",
                 "size": 9548184,
-                "download_count": 437,
+                "download_count": 439,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v140/server-release.jar",
                 "created_at": "2022-11-01T06:10:45Z",
                 "updated_at": "2022-11-01T06:10:46Z"
@@ -2066,7 +2066,7 @@
             {
                 "name": "server-release.jar",
                 "size": 9204157,
-                "download_count": 1044,
+                "download_count": 1045,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v139/server-release.jar",
                 "created_at": "2022-10-04T21:46:04Z",
                 "updated_at": "2022-10-04T21:46:05Z"
@@ -2092,7 +2092,7 @@
             {
                 "name": "server-release.jar",
                 "size": 8993186,
-                "download_count": 1664,
+                "download_count": 1665,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v138/server-release.jar",
                 "created_at": "2022-08-30T10:52:50Z",
                 "updated_at": "2022-08-30T10:52:56Z"
@@ -2118,7 +2118,7 @@
             {
                 "name": "server-release.jar",
                 "size": 8898992,
-                "download_count": 2025,
+                "download_count": 2026,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v137/server-release.jar",
                 "created_at": "2022-08-04T18:22:16Z",
                 "updated_at": "2022-08-04T18:22:17Z"
@@ -2144,7 +2144,7 @@
             {
                 "name": "server-release.jar",
                 "size": 8869691,
-                "download_count": 1841,
+                "download_count": 1842,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v136.1/server-release.jar",
                 "created_at": "2022-07-19T02:44:03Z",
                 "updated_at": "2022-07-19T02:44:04Z"
@@ -2170,7 +2170,7 @@
             {
                 "name": "server-release.jar",
                 "size": 8804764,
-                "download_count": 901,
+                "download_count": 902,
                 "download_url": "https://github.com/Anuken/Mindustry/releases/download/v136/server-release.jar",
                 "created_at": "2022-07-16T15:08:40Z",
                 "updated_at": "2022-07-16T15:08:54Z"
